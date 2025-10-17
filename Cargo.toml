@@ -1,0 +1,12 @@
+[package]
+name = "bazzaru"
+version = "0.1.0"
+description = "a rust cli buzzer"
+authors = ["alu sinha <muztoba.sinha@gmail.com>"]
+license = "MIT"
+edition = "2024"
+
+[dependencies]
+crossterm = "0.28.1"
+ratatui = "0.29.0"
+color-eyre = "0.6.3"
